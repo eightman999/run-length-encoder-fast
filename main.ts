@@ -1,0 +1,1 @@
+fs=require("fs");I=process.env.MAKEFUN_INPUT_DIR||"/input";O=process.env.MAKEFUN_OUTPUT_DIR||"/output";fs.mkdirSync(O,{recursive:true});for(f of fs.readdirSync(I))if(f.endsWith(".in")){L=fs.readFileSync(I+"/"+f,"utf8").split("\n");fs.writeFileSync(O+"/"+f.slice(0,-3)+".out",L.slice(1,+L[0]+1).map(s=>s.replace(/(.)\1*/g,(m,c)=>m.length+c)).join("\n")+"\n")}
