@@ -1,9 +1,9 @@
-# tiny-rle-encoder
+# run-length-encoder-fast
 
-[![make.fun u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
-[![rank](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/eightman999/tiny-rle-encoder/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
-[![reward](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/eightman999/tiny-rle-encoder/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
+[![make.fun u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58/eightman999/run-length-encoder-fast/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58/eightman999/run-length-encoder-fast/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
 
-An entry for [make.fun's u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e).
+An entry for [make.fun's u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58).
 
-`main.ts` is a compact run-length encoder: it reads each case in `/input/<id>.in` (first line T, then T strings) and writes each string encoded as count+letter runs to `/output/<id>.out`.
+`main.py` encodes each `/input/<id>.in` file (one line of lowercase letters) by run length and writes it to `/output/<id>.out`: every maximal run of one letter becomes that letter followed by the run length in decimal. A single compiled regex finds every run in C speed, and the pieces are joined once.
