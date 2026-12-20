@@ -1,6 +1,7 @@
 # Run-length encode each input file in one pass:
 # a single compiled regex finds every maximal run of a repeated letter,
-# each run becomes the letter plus its length formatted as bytes,
+# each run becomes the letter plus its length formatted as bytes
+# (a run of length one is written with an explicit count of 1),
 # and the pieces are joined once into the output.
 import os, re, glob
 
